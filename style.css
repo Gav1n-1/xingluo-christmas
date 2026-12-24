@@ -12,6 +12,14 @@ nav button:disabled{pointer-events:none;opacity:0}
 #menu{top:max(6px,env(safe-area-inset-top));right:max(6px,env(safe-area-inset-right));opacity:0;transition:opacity .6s}
 #menu svg{width:23px;fill:none;stroke:currentColor;stroke-width:1.35;stroke-linecap:round}
 #menu:hover,#menu:focus-visible,.wake #menu{opacity:.75}
+#music{position:absolute;top:max(6px,env(safe-area-inset-top));left:max(6px,env(safe-area-inset-left));width:44px;height:44px;display:grid;place-items:center;border-radius:50%;color:#ffebc1;opacity:.87;transition:opacity .5s}
+#music svg{width:22px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 1px 4px #021128)}
+#music .waves,#music.playing .muted{display:none}
+#music.playing .waves{display:inline}
+#music.playing{opacity:.48}
+#music:is(:hover,:focus-visible),.wake #music{opacity:1}
+#music span{position:absolute;left:40px;white-space:nowrap;letter-spacing:.08em;font-size:14px;color:#ffefd1;text-shadow:0 1px 6px #000;opacity:0;pointer-events:none;transition:opacity .5s}
+#music.notify span{opacity:1;pointer-events:auto}
 #tip{position:absolute;bottom:max(4vh,env(safe-area-inset-bottom));bottom:calc(max(4vh,env(safe-area-inset-bottom)) + 28px);margin:0;width:100%;text-align:center;pointer-events:none;text-shadow:0 1px 5px #000;opacity:0;transition:opacity .6s;font-size:clamp(14px,1.95vh,18px);letter-spacing:.08em}
 #host-credit{position:fixed;left:max(10px,env(safe-area-inset-left));bottom:max(8px,env(safe-area-inset-bottom));z-index:10;display:inline-flex;align-items:center;padding:3px 10px;border:1px solid #b8cbe51f;border-radius:999px;background:#050c1cc9;color:#c5d2e4b8;font:11px/1.4 system-ui,sans-serif;letter-spacing:.02em;white-space:nowrap;pointer-events:none;text-shadow:0 1px 4px #000}
 #host-credit a{color:inherit;text-decoration:underline;text-underline-offset:2px;pointer-events:auto;touch-action:manipulation;padding:10px 4px;margin:-10px -4px}
