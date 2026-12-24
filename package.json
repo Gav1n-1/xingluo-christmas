@@ -1,0 +1,12 @@
+{
+  "name": "xingluo-christmas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "星落圣诞夜互动网站",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

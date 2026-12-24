@@ -1,0 +1,21 @@
+*{box-sizing:border-box;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:#050c1c;color:#fff7df;overflow:hidden;font-family:"Songti SC",SimSun,serif}
+main,#night,canvas{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;touch-action:none}
+#night{background:url(sky.webp) center/100% 100% no-repeat;transform-origin:50% 79%;height:94%;will-change:transform,opacity}
+#night:after{content:"";position:absolute;inset:0;background:linear-gradient(#132d520f,#2553831a 71%,transparent 85%,#050c1c)}
+@media(max-aspect-ratio: 1/1){#night{height:100%;background-image:url(phone.webp)}}
+button{color:inherit;background:none;cursor:pointer;border:0;font:inherit;padding:0;touch-action:none}
+nav button{position:absolute;width:54px;height:54px;transform:translate(-50%,-50%);border-radius:50%;font-size:14px;text-shadow:0 1px 4px #000;opacity:0;transition:opacity .3s;white-space:nowrap;text-indent:.15em;letter-spacing:.15em;padding-top:55px;line-height:1}
+nav button:hover,nav button:focus-visible,.manual nav button{opacity:.82}
+nav button:disabled{pointer-events:none;opacity:0}
+#menu,#close{width:44px;height:44px;position:absolute;right:8px;top:8px;font:26px system-ui}
+#menu{top:max(6px,env(safe-area-inset-top));right:max(6px,env(safe-area-inset-right));opacity:0;transition:opacity .6s}
+#menu svg{width:23px;fill:none;stroke:currentColor;stroke-width:1.35;stroke-linecap:round}
+#menu:hover,#menu:focus-visible,.wake #menu{opacity:.75}
+#tip{position:absolute;bottom:max(4vh,env(safe-area-inset-bottom));margin:0;width:100%;text-align:center;pointer-events:none;text-shadow:0 1px 5px #000;opacity:0;transition:opacity .6s;font-size:clamp(14px,1.95vh,18px);letter-spacing:.08em}
+dialog{color:#ebf2ff;background:#08162ee6;backdrop-filter:blur(18px);border:1px solid #a6bdd345;border-radius:24px;width:min(376px,91vw);padding:28px;box-shadow:0 20px 70px #0006;font:16px/1.8 system-ui,sans-serif}
+dialog::backdrop{background:#030b19a3}
+dialog h2{text-align:center;color:#ffebc1;font:normal 25px "Songti SC",SimSun,serif;letter-spacing:.16em;margin:6px 0 20px}
+dialog div{display:flex;justify-content:center;gap:12px;margin-top:20px}
+dialog div button{padding:5px 19px;border:1px solid #ffdb9b80;color:#ffe7bb;border-radius:40px}
+dialog div button:hover{background:#ffffff14}

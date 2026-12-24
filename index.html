@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#040d19">
+<title>星落圣诞夜</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ffe5ae' d='M16 0L20 11L32 12L23 20L26 32L16 25L6 32L9 20L0 12L12 11Z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<div id="night"></div>
+<canvas id="scene" tabindex="0" role="button" aria-label="星落圣诞夜，点树展开银河，拖动旋转，长按牵起星光，轻点收回"></canvas>
+<nav aria-label="星屑与顶星"><button>月银</button><button>烟粉</button><button>杏桃</button><button>琥珀</button><button>顶星</button></nav>
+<p id="tip" role="status"></p>
+<button id="menu" aria-label="玩法与重播" title="玩法与重播"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 4.5 2.55C12.3 12.3 12 13 12 14M12 17v.1"/></svg></button>
+<dialog>
+<button id="close" aria-label="关闭">×</button><h2>星落圣诞夜</h2>
+<p>拖动夜空两侧的月银、烟粉、杏桃和琥珀星屑，给树添上层层星光。也可以轻点它们。</p>
+<p>把金色顶星送到树梢，穿过树心看烟花。</p>
+<p>轻点树身展开银河。拖动旋转，长按后移动，牵起星光。轻点收回。</p>
+<div><button id="again">重播</button><button id="play">亲手点亮</button></div>
+</dialog>
+</main>
+<script src="stars.js"></script>
+</body></html>
