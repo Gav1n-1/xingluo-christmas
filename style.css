@@ -12,7 +12,10 @@ nav button:disabled{pointer-events:none;opacity:0}
 #menu{top:max(6px,env(safe-area-inset-top));right:max(6px,env(safe-area-inset-right));opacity:0;transition:opacity .6s}
 #menu svg{width:23px;fill:none;stroke:currentColor;stroke-width:1.35;stroke-linecap:round}
 #menu:hover,#menu:focus-visible,.wake #menu{opacity:.75}
-#tip{position:absolute;bottom:max(4vh,env(safe-area-inset-bottom));margin:0;width:100%;text-align:center;pointer-events:none;text-shadow:0 1px 5px #000;opacity:0;transition:opacity .6s;font-size:clamp(14px,1.95vh,18px);letter-spacing:.08em}
+#tip{position:absolute;bottom:max(4vh,env(safe-area-inset-bottom));bottom:calc(max(4vh,env(safe-area-inset-bottom)) + 28px);margin:0;width:100%;text-align:center;pointer-events:none;text-shadow:0 1px 5px #000;opacity:0;transition:opacity .6s;font-size:clamp(14px,1.95vh,18px);letter-spacing:.08em}
+#host-credit{position:fixed;left:max(10px,env(safe-area-inset-left));bottom:max(8px,env(safe-area-inset-bottom));z-index:10;display:inline-flex;align-items:center;padding:3px 10px;border:1px solid #b8cbe51f;border-radius:999px;background:#050c1cc9;color:#c5d2e4b8;font:11px/1.4 system-ui,sans-serif;letter-spacing:.02em;white-space:nowrap;pointer-events:none;text-shadow:0 1px 4px #000}
+#host-credit a{color:inherit;text-decoration:underline;text-underline-offset:2px;pointer-events:auto;touch-action:manipulation;padding:10px 4px;margin:-10px -4px}
+#host-credit a:hover,#host-credit a:focus-visible{color:#ffe5ae}
 dialog{color:#ebf2ff;background:#08162ee6;backdrop-filter:blur(18px);border:1px solid #a6bdd345;border-radius:24px;width:min(376px,91vw);padding:28px;box-shadow:0 20px 70px #0006;font:16px/1.8 system-ui,sans-serif}
 dialog::backdrop{background:#030b19a3}
 dialog h2{text-align:center;color:#ffebc1;font:normal 25px "Songti SC",SimSun,serif;letter-spacing:.16em;margin:6px 0 20px}
